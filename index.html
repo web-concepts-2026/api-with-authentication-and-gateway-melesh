@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="login-view" class="login-view" hidden>
+    <form id="login-form">
+      <h1>Log in</h1>
+      <label for="login">Login</label>
+      <input id="login" name="login" type="text" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" required>
+      <p id="login-error" class="login-error"></p>
+      <button type="submit" class="btn btn-primary">Log in</button>
+    </form>
+  </section>
+
+  <div id="app-view" hidden>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">TechShop</a>
+      <nav class="nav">
+        <a href="#" class="active">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">Brands</a>
+        <a href="#">About</a>
+      </nav>
+      <span id="user-name"></span>
+      <button type="button" class="cart-btn" id="cart-btn">
+        Cart <span class="badge" id="cart-count">0</span>
+      </button>
+      <button type="button" class="btn btn-sm" id="logout-btn">Log out</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <p id="status" class="status"></p>
+
+    <!-- Example markup for one product. Replace these static cards with ones rendered from the API. -->
+    <section id="products" class="products"></section>
+
+    <nav class="pagination" id="pagination">
+      <button type="button" id="prev-btn" class="prev-btn" disabled>← Prev</button>
+      <span id="page-info" class="page-info"></span>
+      <button type="button" id="next-btn" class="next-btn">Next →</button>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 TechShop · KSE Web Concepts · DOM practice</p>
+    </div>
+  </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
